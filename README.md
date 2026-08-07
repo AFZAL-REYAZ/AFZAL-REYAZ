@@ -1,21 +1,71 @@
-# 👋 Hi, I'm Afzal Reyaz
+👋 Hi, I'm Afzal Reyaz
+🚀 Senior Full Stack Engineer | MERN Stack | AI & RAG Applications | AWS | SaaS Product Developer
 
-## 🚀 MERN Stack Developer | 2D & 3D Web Application Developer
+I'm a Full Stack Engineer with 3+ years of experience building scalable web applications, SaaS products, and AI-powered business solutions.
 
-Passionate Full-Stack Developer with 3+ years of experience building modern web applications using the MERN Stack (MongoDB, Express.js, React.js, and Node.js).
+I enjoy solving real-world business problems by designing clean architectures, building secure backend systems, and delivering production-ready applications. My expertise spans the complete development lifecycle—from frontend development and backend APIs to AWS deployment and CI/CD automation.
 
-I specialize in creating interactive business applications, admin dashboards, and custom web solutions. Along with traditional web development, I have experience working with 2D visualization systems and am currently expanding my expertise into 3D web development using Three.js.
+💼 What I Do
+💻 Build scalable SaaS applications
+⚛️ Develop modern React.js applications
+🚀 Design secure Node.js & Express.js backend APIs
+🗄️ Design efficient MongoDB & PostgreSQL databases
+☁️ Deploy production applications on AWS
+🔄 Implement CI/CD using GitHub Actions
+🤖 Build AI-powered business applications using RAG and LLMs
+📈 Optimize application performance and scalability
+👥 Lead development teams and mentor developers
+🚀 Currently Building
+EasyGlassBill
 
-### 💼 About Me
+An AI-powered SaaS ERP & Accounting platform for Glass, Window & Aluminium businesses.
 
-- 💻 MERN Stack Developer with 3+ years of experience
-- 🚀 Strong expertise in React.js, Node.js, Express.js, and MongoDB
-- 🎨 Experienced in developing both 2D and 3D web-based visualization applications
-- 🌱 Currently learning Three.js and advanced 3D web technologies
-- 🏗️ Currently building a 3D Windows & Doors Visualization Project
-- ⚡ Skilled in REST APIs, Redux Toolkit, Authentication, and Database Design
-- 🤝 Open to collaboration on Full-Stack, 2D Visualization, and 3D Web Projects
-- 🎯 Passionate about building scalable and user-friendly applications
+Key Features
+📄 Quotation Management
+🧾 GST Invoice Generation
+👥 Customer & Party Management
+📦 Inventory & Stock Management
+💰 Payment Tracking & Customer Ledger
+🏭 Production & Glass Optimization
+✂️ Offcut Inventory Management
+📑 PDF Generation
+🔐 JWT Authentication & RBAC
+🏢 Multi-Tenant Architecture
+🤖 AI Projects
+
+Recently, I built an AI Business Assistant inside EasyGlassBill.
+
+Features
+Retrieval-Augmented Generation (RAG)
+PDF & Text Knowledge Base
+Vector Embeddings
+Semantic Search
+AI Tool Calling
+Business Intent Detection
+Redis Conversation Memory
+Live Business Data Retrieval
+Multi-Tenant AI Architecture
+☁️ Production Architecture
+Frontend
+
+React.js → GitHub Actions → AWS S3 → CloudFront
+
+Backend
+
+Node.js → Express.js → AWS EC2 → PM2 → MongoDB Atlas
+
+🛠 Tech Stack
+Frontend, React.js,JavaScript,Redux Toolkit,Tailwind CSS,HTML5,CSS3,Backend,Node.js,Express.js,REST APIs,JWT Authentication,Databases,MongoDB,PostgreSQL,Redis,AI,LLM Integration,RAG,Vector Search,Embeddings,Prompt Engineering,OpenRouter API,Cloud & DevOps,AWS EC2,AWS S3,CloudFront,GitHub Actions,PM2,Nginx,Tools,Git,GitHub,Postman
+
+🌟 Featured Projects
+🚀 EasyGlassBill – AI-Powered SaaS ERP & Accounting Platform
+📄 ThePDFZone – SEO-Optimized PDF Utility Platform
+📰 IPC News – News & CMS Platform
+🎓 Educational CRM & Online Examination Platform
+🛒 E-commerce Platform with Razorpay Integration
+📫 Connect With Me
+💼 LinkedIn: linkedin.com/in/afzalreyaz
+📧 Email: afjalreyaz@gmail.com
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://www.instagram.com/afzal_reyaz) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/afzal-reyaz/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:afjalreyaz@gmail.com) 
 
